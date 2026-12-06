@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Vienna",
-  "updated_at": "2026-11-20T12:08:19.115Z",
+  "updated_at": "2026-12-06T15:54:44.888Z",
   "stations": [
     {
       "id": "gm",
@@ -2987,6 +2987,28 @@
     "2026-12-07": {
       "trips": [
         {
+          "id": "2026-12-07-castle-1330",
+          "kind": "castle",
+          "stops": [
+            {
+              "station": "gm",
+              "time": "13:30"
+            },
+            {
+              "station": "tos",
+              "time": "13:40"
+            },
+            {
+              "station": "gr",
+              "time": "14:15"
+            },
+            {
+              "station": "gm",
+              "time": "14:20"
+            }
+          ]
+        },
+        {
           "id": "2026-12-07-panorama-0",
           "kind": "panorama",
           "stops": [
@@ -3016,6 +3038,16 @@
       "rounds": {
         "gm": [
           {
+            "departure": "13:30",
+            "arrival": "14:20",
+            "kind": "castle",
+            "via": [
+              "Toscana-Park",
+              "Grünbergseilbahn"
+            ],
+            "pauseMinutes": 0
+          },
+          {
             "departure": "14:45",
             "arrival": "16:15",
             "kind": "panorama",
@@ -3031,8 +3063,29 @@
         "trk": [],
         "ebe": [],
         "alt": [],
-        "gr": [],
-        "tos": []
+        "gr": [
+          {
+            "departure": "14:15",
+            "arrival": "16:10",
+            "via": [
+              "Gmunden Rathausplatz",
+              "Toscana-Park",
+              "Traunkirchen"
+            ],
+            "pauseMinutes": 25
+          }
+        ],
+        "tos": [
+          {
+            "departure": "13:40",
+            "arrival": "14:55",
+            "via": [
+              "Grünbergseilbahn",
+              "Gmunden Rathausplatz"
+            ],
+            "pauseMinutes": 25
+          }
+        ]
       }
     },
     "2026-12-08": {
