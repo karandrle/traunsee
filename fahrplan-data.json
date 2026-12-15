@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Vienna",
-  "updated_at": "2026-12-10T15:09:28.799Z",
+  "updated_at": "2026-12-15T10:53:42.320Z",
   "stations": [
     {
       "id": "gm",
@@ -4424,6 +4424,21 @@
     "2026-12-18": {
       "trips": [
         {
+          "id": "2026-12-18-castle-1330",
+          "kind": "castle",
+          "stops": [
+            {
+              "station": "gm",
+              "time": "13:30"
+            },
+            {
+              "station": "gm",
+              "time": "14:20",
+              "approximate": true
+            }
+          ]
+        },
+        {
           "id": "2026-12-18-panorama-0",
           "kind": "panorama",
           "stops": [
@@ -4452,6 +4467,15 @@
       ],
       "rounds": {
         "gm": [
+          {
+            "departure": "13:30",
+            "arrival": "14:20",
+            "kind": "castle",
+            "via": [],
+            "pauseMinutes": 0,
+            "approximateArrival": true,
+            "durationMinutes": 50
+          },
           {
             "departure": "14:45",
             "arrival": "16:15",
