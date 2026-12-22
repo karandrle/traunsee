@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Vienna",
-  "updated_at": "2026-12-15T10:53:42.320Z",
+  "updated_at": "2026-12-22T16:13:59.120Z",
   "stations": [
     {
       "id": "gm",
@@ -497,6 +497,28 @@
         "gr": []
       }
     },
+    "2026-11-14": {
+      "trips": [],
+      "rounds": {
+        "gm": [],
+        "gh": [],
+        "trk": [],
+        "ebe": [],
+        "alt": [],
+        "gr": []
+      }
+    },
+    "2026-11-15": {
+      "trips": [],
+      "rounds": {
+        "gm": [],
+        "gh": [],
+        "trk": [],
+        "ebe": [],
+        "alt": [],
+        "gr": []
+      }
+    },
     "2026-11-16": {
       "trips": [
         {
@@ -537,28 +559,6 @@
             "approximateArrival": true
           }
         ],
-        "gh": [],
-        "trk": [],
-        "ebe": [],
-        "alt": [],
-        "gr": []
-      }
-    },
-    "2026-11-14": {
-      "trips": [],
-      "rounds": {
-        "gm": [],
-        "gh": [],
-        "trk": [],
-        "ebe": [],
-        "alt": [],
-        "gr": []
-      }
-    },
-    "2026-11-15": {
-      "trips": [],
-      "rounds": {
-        "gm": [],
         "gh": [],
         "trk": [],
         "ebe": [],
@@ -5043,13 +5043,69 @@
       "rounds": {
         "gm": [
           {
-            "name": "Weihnachtsmärchen am Schiff",
+            "kind": "castle",
+            "departure": "12:00",
+            "arrival": "12:50",
+            "via": [],
+            "pauseMinutes": 0,
+            "approximateArrival": true,
+            "durationMinutes": 50
+          },
+          {
+            "name": "Weihnachtsmärchen - AUSGEBUCHT",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "reservationRequired": true
+            "reservationRequired": true,
+            "soldOut": true
           }
         ]
+      }
+    },
+    "2026-12-25": {
+      "trips": [
+        {
+          "id": "2026-12-25-panorama-0",
+          "kind": "panorama",
+          "stops": [
+            {
+              "station": "gm",
+              "time": "14:45"
+            },
+            {
+              "station": "trk",
+              "time": "15:30"
+            },
+            {
+              "station": "gr",
+              "time": "16:10"
+            },
+            {
+              "station": "gm",
+              "time": "16:15"
+            }
+          ]
+        }
+      ],
+      "rounds": {
+        "gm": [
+          {
+            "departure": "14:45",
+            "arrival": "16:15",
+            "kind": "panorama",
+            "via": [
+              "Traunkirchen",
+              "Grünbergseilbahn"
+            ],
+            "pauseMinutes": 0
+          }
+        ],
+        "gh": [],
+        "trk": [],
+        "ebe": [],
+        "alt": [],
+        "gr": [],
+        "tos": []
       }
     },
     "2026-12-26": {
