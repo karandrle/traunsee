@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Vienna",
-  "updated_at": "2026-12-22T16:13:59.120Z",
+  "updated_at": "2026-12-24T10:02:58.710Z",
   "stations": [
     {
       "id": "gm",
@@ -5063,41 +5063,17 @@
       }
     },
     "2026-12-25": {
-      "trips": [
-        {
-          "id": "2026-12-25-panorama-0",
-          "kind": "panorama",
-          "stops": [
-            {
-              "station": "gm",
-              "time": "14:45"
-            },
-            {
-              "station": "trk",
-              "time": "15:30"
-            },
-            {
-              "station": "gr",
-              "time": "16:10"
-            },
-            {
-              "station": "gm",
-              "time": "16:15"
-            }
-          ]
-        }
-      ],
+      "trips": [],
       "rounds": {
         "gm": [
           {
-            "departure": "14:45",
-            "arrival": "16:15",
-            "kind": "panorama",
-            "via": [
-              "Traunkirchen",
-              "Grünbergseilbahn"
-            ],
-            "pauseMinutes": 0
+            "kind": "castle",
+            "departure": "15:00",
+            "arrival": "16:00",
+            "via": [],
+            "pauseMinutes": 0,
+            "approximateArrival": true,
+            "routeUnspecified": true
           }
         ],
         "gh": [],
@@ -5113,11 +5089,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
@@ -5127,11 +5105,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
@@ -5141,11 +5121,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
@@ -5155,11 +5137,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
@@ -5169,11 +5153,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
@@ -5183,11 +5169,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
@@ -5197,11 +5185,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
@@ -5211,11 +5201,13 @@
       "rounds": {
         "gm": [
           {
-            "name": "Winterfahrten am Traunsee",
+            "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
             "via": [],
             "pauseMinutes": 0,
-            "durationMinutes": 60
+            "durationMinutes": 60,
+            "arrival": "15:00",
+            "routeUnspecified": true
           }
         ]
       }
