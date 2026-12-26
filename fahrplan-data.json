@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Vienna",
-  "updated_at": "2026-12-26T10:21:10.200Z",
+  "updated_at": "2026-12-26T13:32:36.549Z",
   "stations": [
     {
       "id": "gm",
@@ -5121,7 +5121,8 @@
             "pauseMinutes": 0,
             "durationMinutes": 60,
             "arrival": "15:00",
-            "routeUnspecified": true
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
           }
         ]
       }
@@ -5137,7 +5138,8 @@
             "pauseMinutes": 0,
             "durationMinutes": 60,
             "arrival": "15:00",
-            "routeUnspecified": true
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
           }
         ]
       }
@@ -5153,7 +5155,8 @@
             "pauseMinutes": 0,
             "durationMinutes": 60,
             "arrival": "15:00",
-            "routeUnspecified": true
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
           }
         ]
       }
@@ -5169,7 +5172,8 @@
             "pauseMinutes": 0,
             "durationMinutes": 60,
             "arrival": "15:00",
-            "routeUnspecified": true
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
           }
         ]
       }
@@ -5185,7 +5189,8 @@
             "pauseMinutes": 0,
             "durationMinutes": 60,
             "arrival": "15:00",
-            "routeUnspecified": true
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
           }
         ]
       }
@@ -5201,7 +5206,8 @@
             "pauseMinutes": 0,
             "durationMinutes": 60,
             "arrival": "15:00",
-            "routeUnspecified": true
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
           }
         ]
       }
@@ -5217,7 +5223,8 @@
             "pauseMinutes": 0,
             "durationMinutes": 60,
             "arrival": "15:00",
-            "routeUnspecified": true
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
           }
         ]
       }
