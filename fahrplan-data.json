@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Europe/Vienna",
-  "updated_at": "2026-12-26T13:32:36.549Z",
+  "updated_at": "2026-12-29T13:50:09.421Z",
   "stations": [
     {
       "id": "gm",
@@ -5165,6 +5165,16 @@
       "trips": [],
       "rounds": {
         "gm": [
+          {
+            "name": "Winterfahrt am Traunsee",
+            "departure": "13:00",
+            "via": [],
+            "pauseMinutes": 0,
+            "durationMinutes": 60,
+            "arrival": "14:00",
+            "routeUnspecified": true,
+            "note": "Inkl. 1 Heißgetränk"
+          },
           {
             "name": "Winterfahrt am Traunsee",
             "departure": "14:00",
